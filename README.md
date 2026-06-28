@@ -81,18 +81,6 @@ v
 
 ---
 
-## Inline Form (optional)
-
-For speed, direction and role can be combined:
-
-```
-v? Why is revenue not growing
-```
-
-Use only when readability is preserved.
-
----
-
 ## Characteristics
 
 * **Non-linear**: supports branching and returns
